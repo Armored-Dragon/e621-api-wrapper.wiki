@@ -1,6 +1,8 @@
 # Basics
  ### [Home](Home)	 
 
+ [Basics](Basics) 
+
  [Features](Features)
 
  [Examples](Examples)	
