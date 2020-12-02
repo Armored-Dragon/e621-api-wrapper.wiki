@@ -1,12 +1,12 @@
 **List** - Search for a post.<br>
 `e621.notesList({ body_matches, note_id, post_tags_match, creator_name, creator_id, is_active, limit })`
 * `Optional`:
-   * `body_matches`: The notes contents to match against.
+   * `body_matches`: The note's contents to match against.
    * `note_id`: Filter for notes based on ID.
    * `post_tags_match`: Filter for a single post.
    * `creator_name`: Filter by the creator name.
    * `creator_id`: Filter by the creator ID.
-   * `is_active`: Filter by active status of the note. Can be `true`, `false`, or `undefined`. Undefined will not return a filtered response.
+   * `is_active`: Filter by the "active" status of the note. Can be `true`, `false`, or `undefined`. Undefined will not return a filtered response.
    * `limit`: The maximum amount of search results to return. 
 ***
 **Create** - Create a note.<br>
