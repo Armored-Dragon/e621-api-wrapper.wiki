@@ -8,4 +8,3 @@
    * `consequent_tag`: Filter for consequent tag.
    * `limit`: The maximum amount of search results to return.
    * `page`: The page to be returned.
-***
