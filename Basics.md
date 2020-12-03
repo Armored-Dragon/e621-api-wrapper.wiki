@@ -1,6 +1,4 @@
-# Basics
 This page contains the basic how-tos of this wrapper.
-Downloading the package, including the package on your project.
 
 ## Downloading
 In your working directory, run the command: `npm install e621-api-wrapper`.
@@ -20,4 +18,4 @@ To use an account, you can supply a `username` **and** `api_key`.
    * `project_name`: The name of the project you are making. This is what will show up in the User-Agent.
    * `username`: (optional) The username of the account to sign in with.
    * `api_key`: (optional) The API key of the account to sign in with.
-   * `base_url`: (optional) The base url to use. (Default: `https://e621.net`)
+   * `base_url`: (optional) The base URL to use. (Default: `https://e621.net`)
